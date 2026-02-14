@@ -40,7 +40,7 @@
     "webpack-dev-server": "^5.2.2"
   },
   "dependencies": {
-    "azure-devops-extension-api": "^4.258.0",
+    "azure-devops-extension-api": "^4.265.0",
     "azure-devops-extension-sdk": "^4.0.2",
     "azure-devops-ui": "^2.259.0",
     "jquery": "^3.7.1",
